@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Build output
+bin/*.app
+bin/*Debug*
+obj/
+build/
+
+# Xcode user settings
+xcuserdata/
+*.xcuserstate
+
+# Editor settings
+.vscode/
+
+# Icon working folder (MyApp.icns is generated from icon.png and is kept)
+MyIcon.iconset/
+
+# Working notes used to write the report (remove this line to publish them)
+REPORT_MATERIALS.md
+
+# Compiled test programs
+report_data/test_accuracy
+report_data/test_scenarios
+report_data/make_csv
