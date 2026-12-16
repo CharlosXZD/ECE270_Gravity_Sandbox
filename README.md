@@ -117,7 +117,7 @@ Full system, 100 years, h = 0.002 (Verlet), after multiplying Jupiter's mass (de
 
 ## License
 
-Released under the [MIT License](LICENSE). openFrameworks, which this project uses, is also MIT licensed.
+Licensed under [Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0)](LICENSE). You may use, share and modify this project with proper credit to the author, but **not for commercial purposes**. This covers the code, documentation and report in this repository; openFrameworks is a separate work under its own MIT license.
 
 ## Use of AI assistance
 
